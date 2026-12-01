@@ -543,4 +543,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/sara-soni/DSA-Q/tree/master/0961-n-repeated-element-in-size-2n-array) |
+## Database
+|  |
+| ------- |
+| [0182-duplicate-emails](https://github.com/sara-soni/DSA-Q/tree/master/0182-duplicate-emails) |
 <!---LeetCode Topics End-->
