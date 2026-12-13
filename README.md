@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/sara-soni/DSA-Q/tree/master/0059-spiral-matrix-ii) |
 | [0066-plus-one](https://github.com/sara-soni/DSA-Q/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/sara-soni/DSA-Q/tree/master/0074-search-a-2d-matrix) |
+| [0079-word-search](https://github.com/sara-soni/DSA-Q/tree/master/0079-word-search) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/sara-soni/DSA-Q/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/sara-soni/DSA-Q/tree/master/0134-gas-station) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/sara-soni/DSA-Q/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/sara-soni/DSA-Q/tree/master/0036-valid-sudoku) |
 | [0059-spiral-matrix-ii](https://github.com/sara-soni/DSA-Q/tree/master/0059-spiral-matrix-ii) |
 | [0074-search-a-2d-matrix](https://github.com/sara-soni/DSA-Q/tree/master/0074-search-a-2d-matrix) |
+| [0079-word-search](https://github.com/sara-soni/DSA-Q/tree/master/0079-word-search) |
 | [0304-range-sum-query-2d-immutable](https://github.com/sara-soni/DSA-Q/tree/master/0304-range-sum-query-2d-immutable) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/sara-soni/DSA-Q/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0840-magic-squares-in-grid](https://github.com/sara-soni/DSA-Q/tree/master/0840-magic-squares-in-grid) |
@@ -196,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/sara-soni/DSA-Q/tree/master/0032-longest-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/sara-soni/DSA-Q/tree/master/0049-group-anagrams) |
 | [0071-simplify-path](https://github.com/sara-soni/DSA-Q/tree/master/0071-simplify-path) |
+| [0079-word-search](https://github.com/sara-soni/DSA-Q/tree/master/0079-word-search) |
 | [0227-basic-calculator-ii](https://github.com/sara-soni/DSA-Q/tree/master/0227-basic-calculator-ii) |
 | [0242-valid-anagram](https://github.com/sara-soni/DSA-Q/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/sara-soni/DSA-Q/tree/master/0290-word-pattern) |
@@ -249,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/sara-soni/DSA-Q/tree/master/0022-generate-parentheses) |
+| [0079-word-search](https://github.com/sara-soni/DSA-Q/tree/master/0079-word-search) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -325,6 +329,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/sara-soni/DSA-Q/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/sara-soni/DSA-Q/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/sara-soni/DSA-Q/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/sara-soni/DSA-Q/tree/master/0101-symmetric-tree) |
