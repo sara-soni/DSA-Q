@@ -110,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0528-random-pick-with-weight](https://github.com/sara-soni/DSA-Q/tree/master/0528-random-pick-with-weight) |
 | [0840-magic-squares-in-grid](https://github.com/sara-soni/DSA-Q/tree/master/0840-magic-squares-in-grid) |
 | [1352-product-of-the-last-k-numbers](https://github.com/sara-soni/DSA-Q/tree/master/1352-product-of-the-last-k-numbers) |
+| [1362-closest-divisors](https://github.com/sara-soni/DSA-Q/tree/master/1362-closest-divisors) |
 | [1486-xor-operation-in-an-array](https://github.com/sara-soni/DSA-Q/tree/master/1486-xor-operation-in-an-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/sara-soni/DSA-Q/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/sara-soni/DSA-Q/tree/master/1822-sign-of-the-product-of-an-array) |
@@ -625,4 +626,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/sara-soni/DSA-Q/tree/master/2097-valid-arrangement-of-pairs) |
+## Prime Factorization
+|  |
+| ------- |
+| [1362-closest-divisors](https://github.com/sara-soni/DSA-Q/tree/master/1362-closest-divisors) |
 <!---LeetCode Topics End-->
