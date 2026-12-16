@@ -97,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/sara-soni/DSA-Q/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/sara-soni/DSA-Q/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/sara-soni/DSA-Q/tree/master/0069-sqrtx) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/sara-soni/DSA-Q/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -630,4 +631,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1362-closest-divisors](https://github.com/sara-soni/DSA-Q/tree/master/1362-closest-divisors) |
+## Recursion
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/sara-soni/DSA-Q/tree/master/0050-powx-n) |
 <!---LeetCode Topics End-->
