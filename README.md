@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/sara-soni/DSA-Q/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/sara-soni/DSA-Q/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/sara-soni/DSA-Q/tree/master/0079-word-search) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/sara-soni/DSA-Q/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/sara-soni/DSA-Q/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/sara-soni/DSA-Q/tree/master/0134-gas-station) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/sara-soni/DSA-Q/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -273,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/sara-soni/DSA-Q/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/sara-soni/DSA-Q/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/sara-soni/DSA-Q/tree/master/0032-longest-valid-parentheses) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/sara-soni/DSA-Q/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/sara-soni/DSA-Q/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0678-valid-parenthesis-string](https://github.com/sara-soni/DSA-Q/tree/master/0678-valid-parenthesis-string) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/sara-soni/DSA-Q/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
